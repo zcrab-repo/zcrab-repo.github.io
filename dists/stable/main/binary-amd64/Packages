@@ -1,0 +1,16 @@
+Package: zcrab
+Version: 0.1.0-1
+Architecture: amd64
+Maintainer: Aha Ha <ahawespe[at]gmail.com>
+Installed-Size: 473
+Depends: libc6 (>= 2.39), lz4, tar, unzip, zstd
+Priority: optional
+Section: utils
+Filename: pool/main/z/zcrab/zcrab_0.1.0-1_amd64.deb
+Size: 189456
+SHA256: 367a3d4cd7b4fad2b1f4200cc3684eaa5a028fee734e0cc7e1642ff8fd507d4d
+SHA1: a529f085623e8cebc0deb82a3b9ac40ecec8934d
+MD5sum: d215a23e18b8e6ed2eb7bcc180ed6098
+Description: [generated from Rust crate zcrab]
+ Detect and decompress different file types
+

@@ -1,0 +1,7 @@
+Origin: zcrab-repo
+Label: Zcrab APT Repository
+Codename: stable
+Architectures: amd64
+Components: main
+Description: APT Repository for zcrab
+SignWith: F624FD5573B53B7F

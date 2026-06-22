@@ -1,0 +1,5 @@
+Component: main
+Origin: zcrab-repo
+Label: Zcrab APT Repository
+Architecture: amd64
+Description: APT Repository for zcrab

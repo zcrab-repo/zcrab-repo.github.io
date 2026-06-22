@@ -1,0 +1,19 @@
+Origin: zcrab-repo
+Label: Zcrab APT Repository
+Codename: stable
+Date: Mon, 22 Jun 2026 02:53:22 UTC
+Architectures: amd64
+Components: main
+Description: APT Repository for zcrab
+MD5Sum:
+ 89ed6757f736e0a890d2f0812adf25a8 515 main/binary-amd64/Packages
+ 71e1733573c3bdbd2b0e4399d0cf6817 396 main/binary-amd64/Packages.gz
+ c191c7ac730fe7b992e53e000e7bbbc6 121 main/binary-amd64/Release
+SHA1:
+ ae29e8d0dd038d5decec8a5fef2091993afbbc4f 515 main/binary-amd64/Packages
+ 4113029c0891216ad471340061b53a6fc4a9cea1 396 main/binary-amd64/Packages.gz
+ 6315ad47d00c3f2fcd69c86c081c3fe496994281 121 main/binary-amd64/Release
+SHA256:
+ 3d4c6dd82b9662edf97edb61e430b52df2674eee6f5edf5e54661fe5d09550fa 515 main/binary-amd64/Packages
+ aec2102fe7b030bc1f59542f7c723f1809302970d631348cf88eb5d39586fbc9 396 main/binary-amd64/Packages.gz
+ fb206dd75f00a9b2524997243cd209794de7ae5fef9ae89ad3bf002522f8acf3 121 main/binary-amd64/Release
